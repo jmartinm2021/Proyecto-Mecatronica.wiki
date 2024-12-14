@@ -6,10 +6,10 @@
 
 ---
 
-📌 **Contenido destacado:**
-- [1]()
-- [2]()
-- [3]()
+🤖 **Creadores**
+- [Rebeca Sánchez Denegri](https://github.com/jmartinm2021)
+- [Jorge Martín Mínguez](https://github.com/rsanchez2021)
+- [José Miguel Jiménez García](https://github.com/jmjimenez2020)
 
 ---
 
