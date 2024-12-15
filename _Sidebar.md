@@ -6,7 +6,6 @@
 
 ### Desarrollo Técnico 🔨
 - [Modelado](Modelado)
-- [Impresión](Impresion)
 - [Montaje](Montaje)
 - [Código](Codigo)
 
