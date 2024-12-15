@@ -14,6 +14,7 @@
 ## 1.3 Cosas a tener en cuenta
 - Lo principal a tener en cuenta a la hora de hacer el cableado es el disponer de cables largos ya que todo los cables de los componentes que están en la cabeza deben pasar por el interior del cuerpo
 - También hay que recalcar que es necesario realizar algunos empalmes entre cables para tener pines suficientes en la Arduino Uno  
+  
 ![image](https://github.com/user-attachments/assets/539e218f-fca7-43fd-a2a3-b2298fb9441f)  
 
 ---
@@ -25,3 +26,10 @@
   - 30 Tornillos M2 x 6
   - Herramientas necesarias: destornilladores, alicates, impresora 3D.
 ## 2.2 Ensamblado de las piezas
+![Ensamblado](https://github.com/jmartinm2021/Proyecto-Mecatronica/blob/main/media/mec_montar.jpeg)
+## 2.3 Cosas a tener en cuenta
+- El orden ideal para montar el robot seria:   
+1º   Montar las ruedas a la base con su respectivo cableado  
+2º   Montar la cabeza al cuerpo con su respectivo cableado  
+3º   Unir la base con el cuerpo  
+4º   Montar los brazos y tapa  
