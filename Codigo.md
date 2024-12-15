@@ -16,8 +16,3 @@ https://github.com/user-attachments/assets/11b72824-3c55-433b-8de9-678b253fafdb
 Tras unos intentos de programar el comportamiento del robot, decidimos que era demasiado complejo, por lo decidimos usar la ESP32 como controlador para poder mover al robot con un mando de PS4.
 
 https://github.com/user-attachments/assets/6f846eb2-dad9-4bbc-a529-fad0c8f5188e
-
-
-## 2. Programación del Robot
-
-asdasd
