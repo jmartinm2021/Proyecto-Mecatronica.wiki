@@ -20,9 +20,10 @@ La primera versión de la base, debía tener capacidad para la placa Arduino, el
 ![image](https://github.com/user-attachments/assets/833f6c43-902a-44cf-926a-0425bdfef114)
 
 
-Pero, al encontrar las ruedas explicadas en  el apartado anterior, cambiamos el modelo para poder tener los servos fuera, reduciendo así el ancho de esta:
+Pero, al encontrar las ruedas del apartado anterior, cambiamos el modelo para poder tener los servos fuera, reduciendo así el ancho de esta:
 
-FOTOOOOOOOOOOOOOOOOOOO
+![image](https://github.com/user-attachments/assets/e16c6e02-4b00-48bf-859f-e610bb69880c)
+
 
 ---
 
@@ -36,7 +37,7 @@ La primera idea fue mantener los brazos quietos y mover el cuerpo mediante un mi
 
 FOTOOOO
 
-Pero a la hora de usarlo, la cabeza pesaba demasiado y no era posible usarlo.
+Pero a la hora de usarlo, la cabeza pesaba demasiado y no era posible utilizarlo.
 La segunda idea fue mantener el cuerpo rígido y mover los brazos desde la cabeza, cada uno con su respectivo servo. Esta opción nos permitía tener un robot mucho más compacto y sin temor a que se desequilibre en cualquier momento. 
 
 Tras un par de cálculos rápidos:
@@ -77,4 +78,17 @@ La cabeza fue de la cosas más simples a la hora de diseñar ya que está compue
 
 ## 6. Mantequillera
 
+Como era nuestra primera vez haciendo una mantequillera, buscamos una de [referencia](https://www.ikea.com/es/es/p/vitrocka-mantequillera-vidrio-incoloro-90486686/), usamos Sketch para las medidas necesarias y el modelado 3D. 
+
+![image](https://github.com/user-attachments/assets/44da44d0-c8d8-4f2f-80e5-c57b5058151d)
+
+
+La única restricción era que el ancho debía ser más grande que la distancia entre los brazos. 
+
 ---
+
+https://github.com/user-attachments/assets/ab0bea0d-1be9-47ff-9abf-e68a1ed6866b
+
+
+
+
