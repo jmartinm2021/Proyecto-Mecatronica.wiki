@@ -22,7 +22,7 @@ A lo largo del desarrollo, hemos pasado por varias etapas que reflejan el progre
 | **Robot Original**  | ![Robot Serie](https://github.com/jmartinm2021/Proyecto-Mecatronica/blob/main/media/mec_foto_referencia.jpeg) | Referencia visual tomada directamente de *Rick and Morty*.                   |
 | **Render Blender**  | ![Render Blender](https://github.com/jmartinm2021/Proyecto-Mecatronica/blob/main/media/Render_Final.jpeg) | Primera versión renderizada en Blender.  |
 | **Modelo FreeCAD**  | ![Modelo FreeCAD](https://github.com/user-attachments/assets/c5763317-aafb-4ed9-8c0e-5af76406dd11) | Diseño técnico y estructural en FreeCAD, optimizado para impresión 3D.      |
-| **Resultado Final** | Luego subo la fotito 😍😘 | Nuestro robot real, impreso en 3D y montado para cumplir su único propósito.       |
+| **Resultado Final** | ![Modelo IRL](https://github.com/user-attachments/assets/b9ee1979-3f79-453f-929a-fef0d0e78ea5) | Nuestro robot real, impreso en 3D y montado para cumplir su único propósito.       |
 
 ---
 
