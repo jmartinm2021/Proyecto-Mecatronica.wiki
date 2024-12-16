@@ -35,7 +35,8 @@ A la hora de hacer el cuerpo, nos generó varias dudas: ¿movemos la cabeza? ¿m
 
 La primera idea fue mantener los brazos quietos y mover el cuerpo mediante un micro servo usando el siguiente enlace:
 
-FOTOOOO
+
+![Captura desde 2024-12-16 09-23-50](https://github.com/user-attachments/assets/0e3bf581-46e8-4148-bb1b-35e7fef71d0e)
 
 Pero a la hora de usarlo, la cabeza pesaba demasiado y no era posible utilizarlo.
 La segunda idea fue mantener el cuerpo rígido y mover los brazos desde la cabeza, cada uno con su respectivo servo. Esta opción nos permitía tener un robot mucho más compacto y sin temor a que se desequilibre en cualquier momento. 
