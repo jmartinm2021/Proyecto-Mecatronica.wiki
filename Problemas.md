@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/8ecd9165-63a8-4856-8260-342d5214eeca
 
 ## 3. Programación
 ### 3.1 ESP32 quemada
-Haciendo pruebas con la ESP32 la quemamos, así que tuvimos que quitarla y no hacer el filtro de color y el control por mando. En su defecto, hicimos un código sencillo para poder mover el robot.
+Haciendo pruebas con la ESP32 la quemamos ya que calculamos el voltaje que necesitaba la ESP32 pero no tuvimos en cuenta el amperaje de la fuente de alimentacion, resultando en que la ESP32 no lo soportase.
 
 ### 3.2 Batería insuficiente
 Para el código sencillos tuvimos un problema de potencia, dado que los servos mandaba constantemente posición, la potencia no era suficiente para mover los motores. La solución más sencilla que encontramos fue conectar y desconectar los servos mediante software cada vez que quería moverse, y así poder tener suficiente potencia para los motores mediante las funciones:
